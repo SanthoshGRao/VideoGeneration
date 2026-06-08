@@ -3,10 +3,12 @@ import type { StorageCategoryType } from "./paths";
 
 /**
  * Whether Vercel Blob storage is available (production Vercel deployment).
- * Falls back to local filesystem when the token isn't configured (local dev).
+ * Supports both token-based auth (BLOB_READ_WRITE_TOKEN) and
+ * OIDC-based auth (BLOB_STORE_ID — auto-configured when linking Blob in Vercel dashboard).
+ * Falls back to local filesystem when neither is configured (local dev).
  */
 export function isBlobEnabled(): boolean {
-  return !!process.env.BLOB_READ_WRITE_TOKEN;
+  return !!(process.env.BLOB_READ_WRITE_TOKEN || process.env.BLOB_STORE_ID);
 }
 
 export interface BlobSaveResult {
