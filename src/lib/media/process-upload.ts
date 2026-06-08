@@ -1,5 +1,5 @@
 import prisma from "@/lib/db/prisma";
-import { saveBuffer, deleteLocalFile } from "@/lib/storage/local";
+import { saveBufferAsync, deleteLocalFile, deleteFileAsync } from "@/lib/storage/local";
 import { StorageCategory, filePath, parseStorageKey } from "@/lib/storage/paths";
 import { validateUploadFile, sanitizeFileName } from "@/lib/validations/upload";
 import { serializeMediaAsset } from "@/lib/storage/serialize";
@@ -46,7 +46,7 @@ export async function processMediaUpload(
   const { isVideo, isAudio, ext } = validateUploadFile(file);
   const buffer = Buffer.from(await file.arrayBuffer());
   const fileName = uniqueFileName(ext);
-  const saved = saveBuffer(StorageCategory.MEDIA, projectId, fileName, buffer);
+  const saved = await saveBufferAsync(StorageCategory.MEDIA, projectId, fileName, buffer);
 
   let width: number | undefined;
   let height: number | undefined;
@@ -89,7 +89,7 @@ export async function processMediaUpload(
       const safeBase = sanitizeFileName(file.name).replace(/\.[^.]+$/, "");
       const thumbExt = thumbnailFile?.type === "image/png" ? "png" : "jpg";
       const thumbName = `thumb-${safeBase.slice(0, 40)}-${Date.now()}.${thumbExt}`;
-      const thumbSaved = saveBuffer(
+      const thumbSaved = await saveBufferAsync(
         StorageCategory.THUMBNAILS,
         projectId,
         thumbName,

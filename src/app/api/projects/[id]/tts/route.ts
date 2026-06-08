@@ -3,12 +3,15 @@ import type { Prisma } from "@/generated/prisma/client";
 import prisma from "@/lib/db/prisma";
 import { requireProjectAccess } from "@/lib/auth/require-project";
 import { handleRouteError } from "@/lib/api/errors";
-import { saveBuffer } from "@/lib/storage/local";
+import { saveBufferAsync } from "@/lib/storage/local";
 import { StorageCategory } from "@/lib/storage/paths";
 import { serializeAudioAsset } from "@/lib/storage/serialize";
 import { ttsBodySchema } from "@/lib/validations/upload";
 import { synthesizeVoiceover } from "@/lib/tts/synthesize-voiceover";
 import { resolveVoicePersona } from "@/lib/tts/voices";
+
+/** Allow up to 120s for TTS synthesis + STT alignment on Vercel */
+export const maxDuration = 120;
 
 type RouteContext = { params: Promise<{ id: string }> };
 
@@ -25,7 +28,7 @@ export async function POST(request: Request, context: RouteContext) {
 
     const fileExt = audioBuffer.toString("ascii", 0, 4) === "RIFF" ? "wav" : "mp3";
     const fileName = `tts-${Date.now()}.${fileExt}`;
-    const saved = saveBuffer(StorageCategory.AUDIO, id, fileName, audioBuffer);
+    const saved = await saveBufferAsync(StorageCategory.AUDIO, id, fileName, audioBuffer);
 
     const audioAsset = await prisma.audioAsset.create({
       data: {

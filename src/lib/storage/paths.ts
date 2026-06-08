@@ -97,3 +97,8 @@ export function assertInsideStorage(absolutePath: string): void {
     throw new Error("Invalid storage path");
   }
 }
+
+/** True when running on Vercel (production or preview deployments) */
+export function isVercelDeployment(): boolean {
+  return !!process.env.VERCEL;
+}

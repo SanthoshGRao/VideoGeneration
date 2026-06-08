@@ -250,14 +250,6 @@ export function VoiceoverPanel({
       (w) => currentTime >= w.start && currentTime < w.end
     ) ?? -1;
 
-  console.log("VOICEOVER_PANEL_DIAGNOSTIC:", {
-    currentTime,
-    activeWordIndex,
-    syncWordsCount: sync?.words.length,
-    firstWord: sync?.words[0],
-    secondWord: sync?.words[1],
-    activeWord: activeWordIndex >= 0 ? sync?.words[activeWordIndex] : null,
-  });
 
   return (
     <div className="space-y-6 max-w-3xl mx-auto">

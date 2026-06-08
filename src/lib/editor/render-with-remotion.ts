@@ -21,7 +21,7 @@ import {
   type StorageCategoryType,
   parseStorageKey,
 } from "@/lib/storage/paths";
-import { mimeFromFileName, saveBuffer } from "@/lib/storage/local";
+import { mimeFromFileName, saveBufferAsync } from "@/lib/storage/local";
 
 const BUNDLE_CACHE_DIR = path.join(process.cwd(), ".remotion-cache");
 const CACHED_BUNDLE_DIR = path.join(BUNDLE_CACHE_DIR, "bundle");
@@ -493,7 +493,7 @@ export async function renderProjectWithRemotion(options: {
 
   const buffer = fs.readFileSync(outputLocation);
   const fileName = `export-${Date.now()}.${format}`;
-  const saved = saveBuffer(StorageCategory.EXPORTS, projectId, fileName, buffer);
+  const saved = await saveBufferAsync(StorageCategory.EXPORTS, projectId, fileName, buffer);
 
   onProgress(100);
 

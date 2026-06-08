@@ -16,7 +16,7 @@ import {
   projectDir,
   StorageCategory,
 } from "@/lib/storage/paths";
-import { saveBuffer } from "@/lib/storage/local";
+import { saveBufferAsync } from "@/lib/storage/local";
 
 function formatSrtTimestamp(ms: number): string {
   const totalMs = Math.max(0, Math.round(ms));
@@ -294,7 +294,7 @@ export async function renderProjectExport(options: {
 
   const buffer = fs.readFileSync(outputPath);
   const fileName = `export-${Date.now()}.${options.format ?? "mp4"}`;
-  const saved = saveBuffer(StorageCategory.EXPORTS, projectId, fileName, buffer);
+  const saved = await saveBufferAsync(StorageCategory.EXPORTS, projectId, fileName, buffer);
 
   onProgress(100);
 
