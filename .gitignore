@@ -30,7 +30,6 @@ yarn-error.log*
 
 # env files
 .env*
-!.env.example
 
 # vercel
 .vercel
@@ -45,11 +44,28 @@ next-env.d.ts
 # local uploads (legacy — prefer /storage)
 /public/uploads/
 
-# user-generated media (keep directory structure only)
-/storage/*
-!/storage/.gitkeep
-!/storage/*/
-!/storage/*/.gitkeep
+# user-generated media — fully excluded from repo
+/storage/
 
 # clerk configuration (can include secrets)
 /.clerk/
+
+# remotion cache
+/.remotion-cache/
+
+# debug & temp files
+debug-dom.html
+dom-dump.html
+downloaded_layout.js
+out.css
+out2.css
+sidebar-report.json
+temp-triage.txt
+scratch/
+check-db.js
+check-project.js
+run-qa.js
+fix-patches.js
+test-dom.js
+test-state.js
+test-tts.js

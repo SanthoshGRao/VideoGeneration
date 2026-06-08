@@ -1,5 +1,0 @@
-file 'C:\Users\santh\OneDrive\Desktop\Video Generation-1\ai-realestate-video\storage\temp\cmphih83x0000bkuqmfl0nlou\seg-0.mp4'
-file 'C:\Users\santh\OneDrive\Desktop\Video Generation-1\ai-realestate-video\storage\temp\cmphih83x0000bkuqmfl0nlou\seg-1.mp4'
-file 'C:\Users\santh\OneDrive\Desktop\Video Generation-1\ai-realestate-video\storage\temp\cmphih83x0000bkuqmfl0nlou\seg-2.mp4'
-file 'C:\Users\santh\OneDrive\Desktop\Video Generation-1\ai-realestate-video\storage\temp\cmphih83x0000bkuqmfl0nlou\seg-3.mp4'
-file 'C:\Users\santh\OneDrive\Desktop\Video Generation-1\ai-realestate-video\storage\temp\cmphih83x0000bkuqmfl0nlou\seg-4.mp4'
