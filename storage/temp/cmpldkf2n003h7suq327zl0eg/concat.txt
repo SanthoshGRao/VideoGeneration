@@ -1,0 +1,2 @@
+file 'C:\Users\santh\OneDrive\Desktop\Video Generation-1\ai-realestate-video\storage\temp\cmpldkf2n003h7suq327zl0eg\seg-0.mp4'
+file 'C:\Users\santh\OneDrive\Desktop\Video Generation-1\ai-realestate-video\storage\temp\cmpldkf2n003h7suq327zl0eg\seg-1.mp4'

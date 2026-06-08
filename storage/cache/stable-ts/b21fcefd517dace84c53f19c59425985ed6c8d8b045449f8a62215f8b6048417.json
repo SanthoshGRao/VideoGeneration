@@ -1,0 +1,577 @@
+[
+  {
+    "word": "ಇದೊಂದು",
+    "start": 0.26,
+    "end": 0.42
+  },
+  {
+    "word": "perfect",
+    "start": 0.42,
+    "end": 0.96
+  },
+  {
+    "word": "farmland",
+    "start": 0.96,
+    "end": 1.62
+  },
+  {
+    "word": "near",
+    "start": 1.62,
+    "end": 1.94
+  },
+  {
+    "word": "Mysore,",
+    "start": 1.94,
+    "end": 2.56
+  },
+  {
+    "word": "weekend",
+    "start": 3.26,
+    "end": 3.26
+  },
+  {
+    "word": "farmhouse",
+    "start": 3.26,
+    "end": 3.84
+  },
+  {
+    "word": "ಗೇ",
+    "start": 3.84,
+    "end": 4.18
+  },
+  {
+    "word": "ಹಾಗು",
+    "start": 4.18,
+    "end": 4.82
+  },
+  {
+    "word": "retirement",
+    "start": 4.82,
+    "end": 4.82
+  },
+  {
+    "word": "ಚೆನ್ನಾಗಿ",
+    "start": 4.82,
+    "end": 5.76
+  },
+  {
+    "word": "ಸುದ್ಧಾಗಿದೆ.",
+    "start": 7.08,
+    "end": 7.08
+  },
+  {
+    "word": "2",
+    "start": 7.08,
+    "end": 7.08
+  },
+  {
+    "word": "Acres",
+    "start": 7.08,
+    "end": 7.22
+  },
+  {
+    "word": "15",
+    "start": 7.22,
+    "end": 7.22
+  },
+  {
+    "word": "Guntas",
+    "start": 7.22,
+    "end": 8.04
+  },
+  {
+    "word": "farm",
+    "start": 8.14,
+    "end": 8.32
+  },
+  {
+    "word": "land,",
+    "start": 8.32,
+    "end": 8.5
+  },
+  {
+    "word": "Mysore",
+    "start": 9.18,
+    "end": 9.34
+  },
+  {
+    "word": "12",
+    "start": 9.34,
+    "end": 9.72
+  },
+  {
+    "word": "ಕಿಲೋಮೀಟರ್,",
+    "start": 9.72,
+    "end": 10.3
+  },
+  {
+    "word": "Mysore–Bengaluru",
+    "start": 10.86,
+    "end": 11.76
+  },
+  {
+    "word": "Expressway",
+    "start": 11.76,
+    "end": 12.46
+  },
+  {
+    "word": "3",
+    "start": 12.72,
+    "end": 12.72
+  },
+  {
+    "word": "ಕಿಲೋಮೀಟರ್,",
+    "start": 12.72,
+    "end": 12.82
+  },
+  {
+    "word": "Bangalore",
+    "start": 13.88,
+    "end": 14.16
+  },
+  {
+    "word": "145",
+    "start": 14.16,
+    "end": 15.02
+  },
+  {
+    "word": "ಕಿಲೋಮೀಟರ್",
+    "start": 15.02,
+    "end": 16.3
+  },
+  {
+    "word": "ದೂರವಿದೆ.",
+    "start": 16.3,
+    "end": 16.44
+  },
+  {
+    "word": "40",
+    "start": 16.88,
+    "end": 16.88
+  },
+  {
+    "word": "feet",
+    "start": 16.88,
+    "end": 17.22
+  },
+  {
+    "word": "tar",
+    "start": 17.22,
+    "end": 17.56
+  },
+  {
+    "word": "road",
+    "start": 17.56,
+    "end": 17.8
+  },
+  {
+    "word": "frontage,",
+    "start": 17.8,
+    "end": 18.7
+  },
+  {
+    "word": "road",
+    "start": 18.82,
+    "end": 18.82
+  },
+  {
+    "word": "access",
+    "start": 18.82,
+    "end": 19.16
+  },
+  {
+    "word": "smoother.",
+    "start": 19.16,
+    "end": 19.6
+  },
+  {
+    "word": "ತಣ್ಣನೆಯ",
+    "start": 20.12,
+    "end": 21.14
+  },
+  {
+    "word": "countryside",
+    "start": 21.14,
+    "end": 21.14
+  },
+  {
+    "word": "views",
+    "start": 21.14,
+    "end": 21.56
+  },
+  {
+    "word": "ಇದೆ,",
+    "start": 21.56,
+    "end": 22.78
+  },
+  {
+    "word": "ಆಕರ್ಷಕ",
+    "start": 22.94,
+    "end": 23.1
+  },
+  {
+    "word": "plantation",
+    "start": 23.12,
+    "end": 23.22
+  },
+  {
+    "word": "ready,",
+    "start": 23.22,
+    "end": 23.56
+  },
+  {
+    "word": "coconut",
+    "start": 24.32,
+    "end": 24.32
+  },
+  {
+    "word": "ಮತ್ತು",
+    "start": 24.32,
+    "end": 24.72
+  },
+  {
+    "word": "mango",
+    "start": 24.72,
+    "end": 25.06
+  },
+  {
+    "word": "trees.",
+    "start": 25.06,
+    "end": 25.34
+  },
+  {
+    "word": "Drip",
+    "start": 25.88,
+    "end": 26.02
+  },
+  {
+    "word": "irrigation",
+    "start": 26.04,
+    "end": 26.44
+  },
+  {
+    "word": "setup",
+    "start": 26.44,
+    "end": 26.84
+  },
+  {
+    "word": "ನೋಡಿ",
+    "start": 26.96,
+    "end": 27.48
+  },
+  {
+    "word": "maintenance",
+    "start": 27.48,
+    "end": 27.66
+  },
+  {
+    "word": "hassle-free.",
+    "start": 27.66,
+    "end": 28.18
+  },
+  {
+    "word": "Water",
+    "start": 28.88,
+    "end": 29.04
+  },
+  {
+    "word": "ನೋಟ",
+    "start": 29.24,
+    "end": 29.34
+  },
+  {
+    "word": "worry",
+    "start": 29.34,
+    "end": 29.64
+  },
+  {
+    "word": "ಬೇಡ,",
+    "start": 29.64,
+    "end": 29.96
+  },
+  {
+    "word": "borewell",
+    "start": 30.32,
+    "end": 30.68
+  },
+  {
+    "word": "(220",
+    "start": 30.68,
+    "end": 30.98
+  },
+  {
+    "word": "ft",
+    "start": 30.98,
+    "end": 31.6
+  },
+  {
+    "word": "depth)",
+    "start": 31.6,
+    "end": 31.88
+  },
+  {
+    "word": "ಮತ್ತು",
+    "start": 32.54,
+    "end": 32.68
+  },
+  {
+    "word": "irrigation",
+    "start": 32.68,
+    "end": 33.12
+  },
+  {
+    "word": "connection",
+    "start": 33.12,
+    "end": 33.46
+  },
+  {
+    "word": "available.",
+    "start": 33.46,
+    "end": 34.22
+  },
+  {
+    "word": "Electricity",
+    "start": 34.54,
+    "end": 35.16
+  },
+  {
+    "word": "ಕೂಡ",
+    "start": 35.3,
+    "end": 35.66
+  },
+  {
+    "word": "ಇದೆ.",
+    "start": 35.66,
+    "end": 35.76
+  },
+  {
+    "word": "Legal",
+    "start": 36.28,
+    "end": 36.28
+  },
+  {
+    "word": "clarity",
+    "start": 36.28,
+    "end": 36.74
+  },
+  {
+    "word": "clear,",
+    "start": 36.74,
+    "end": 37.22
+  },
+  {
+    "word": "single",
+    "start": 37.72,
+    "end": 37.72
+  },
+  {
+    "word": "ownership.",
+    "start": 37.72,
+    "end": 38.3
+  },
+  {
+    "word": "Additional",
+    "start": 39.04,
+    "end": 39.04
+  },
+  {
+    "word": "ಗೇ,",
+    "start": 39.04,
+    "end": 39.32
+  },
+  {
+    "word": "farm",
+    "start": 39.5,
+    "end": 39.52
+  },
+  {
+    "word": "house",
+    "start": 39.52,
+    "end": 39.84
+  },
+  {
+    "word": "foundation",
+    "start": 39.84,
+    "end": 40.2
+  },
+  {
+    "word": "ready",
+    "start": 40.2,
+    "end": 40.66
+  },
+  {
+    "word": "ಇದೆ,",
+    "start": 40.66,
+    "end": 40.82
+  },
+  {
+    "word": "compound",
+    "start": 41.26,
+    "end": 41.5
+  },
+  {
+    "word": "fencing",
+    "start": 41.5,
+    "end": 41.98
+  },
+  {
+    "word": "secured.",
+    "start": 41.98,
+    "end": 42.52
+  },
+  {
+    "word": "Land",
+    "start": 42.94,
+    "end": 43.14
+  },
+  {
+    "word": "near",
+    "start": 43.14,
+    "end": 43.38
+  },
+  {
+    "word": "Ranganathittu",
+    "start": 43.38,
+    "end": 44.16
+  },
+  {
+    "word": "Bird",
+    "start": 44.16,
+    "end": 44.32
+  },
+  {
+    "word": "Sanctuary,",
+    "start": 44.32,
+    "end": 44.92
+  },
+  {
+    "word": "Srirangapatna",
+    "start": 45.28,
+    "end": 45.96
+  },
+  {
+    "word": "Fort.",
+    "start": 45.96,
+    "end": 46.34
+  },
+  {
+    "word": "Proposed",
+    "start": 46.76,
+    "end": 47.12
+  },
+  {
+    "word": "industrial",
+    "start": 47.12,
+    "end": 47.66
+  },
+  {
+    "word": "corridor",
+    "start": 47.66,
+    "end": 48.12
+  },
+  {
+    "word": "makes",
+    "start": 48.12,
+    "end": 48.4
+  },
+  {
+    "word": "investment-wise",
+    "start": 48.4,
+    "end": 49.36
+  },
+  {
+    "word": "smart",
+    "start": 49.36,
+    "end": 49.66
+  },
+  {
+    "word": "choice.",
+    "start": 49.66,
+    "end": 49.76
+  },
+  {
+    "word": "Total",
+    "start": 50.44,
+    "end": 50.62
+  },
+  {
+    "word": "price",
+    "start": 50.62,
+    "end": 51
+  },
+  {
+    "word": "1",
+    "start": 51,
+    "end": 51.24
+  },
+  {
+    "word": "point",
+    "start": 51.24,
+    "end": 51.5
+  },
+  {
+    "word": "45",
+    "start": 51.5,
+    "end": 51.82
+  },
+  {
+    "word": "crore,",
+    "start": 51.82,
+    "end": 52.48
+  },
+  {
+    "word": "negotiable.",
+    "start": 52.84,
+    "end": 53.4
+  },
+  {
+    "word": "ಟೈಮ್",
+    "start": 53.86,
+    "end": 54.2
+  },
+  {
+    "word": "ಬೇಡ",
+    "start": 54.2,
+    "end": 54.3
+  },
+  {
+    "word": "ಸೈಟ್",
+    "start": 54.3,
+    "end": 54.82
+  },
+  {
+    "word": "ವಿಸಿಟ್",
+    "start": 54.82,
+    "end": 54.84
+  },
+  {
+    "word": "ಮಾಡೋಕ್ಕೆ,",
+    "start": 54.84,
+    "end": 55
+  },
+  {
+    "word": "WhatsApp",
+    "start": 55.11,
+    "end": 55.86
+  },
+  {
+    "word": "ನಲ್ಲಿ",
+    "start": 55.86,
+    "end": 56.48
+  },
+  {
+    "word": "D",
+    "start": 56.48,
+    "end": 56.58
+  },
+  {
+    "word": "M",
+    "start": 56.58,
+    "end": 56.74
+  },
+  {
+    "word": "ಮಾಡಿ.",
+    "start": 56.74,
+    "end": 57.04
+  }
+]
